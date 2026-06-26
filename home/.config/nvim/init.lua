@@ -38,6 +38,12 @@ npx @johnnymorganz/stylua-bin ./init.lua
 -- Enable faster startup by caching compiled Lua modules
 vim.loader.enable()
 
+-- Indentation
+vim.o.expandtab = true
+vim.o.tabstop = 2
+vim.o.shiftwidth = 2
+vim.o.softtabstop = 2
+
 -- Raise a dialog asking if you wish to save the current file(s)
 vim.o.confirm = true
 
