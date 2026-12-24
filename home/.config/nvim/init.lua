@@ -476,7 +476,13 @@ require('lazy').setup({
           map('<C-k>', vim.lsp.buf.signature_help, 'signature documentation', { 'n', 'i' })
 
           map('<leader>rn', vim.lsp.buf.rename, '[r]e[n]ame')
-          map('<leader>ca', vim.lsp.buf.code_action, '[c]ode [a]ction', { 'n', 'x' })
+          map('<leader>ca', function()
+            vim.lsp.buf.code_action {
+              filter = function(action)
+                return action.disabled == nil
+              end,
+            }
+          end, '[c]ode [a]ction', { 'n', 'x' })
 
           map('gD', vim.lsp.buf.type_definition, '[g]oto type [D]efinition')
           map('<leader>gd', vim.lsp.buf.definition, '[g]oto [d]efinition')
