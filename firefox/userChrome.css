@@ -10,7 +10,19 @@
 
 /* Sidebar */
 
-#sidebar-box[sidebarcommand="treestyletab_piro_sakura_ne_jp-sidebar-action"] #sidebar-header {
+#sidebar-splitter {
+  background-color: -moz-dialog !important;
+}
+
+#sidebar-box {
+  border: none !important;
+
+  #sidebar-container[hidden] ~ & {
+    --space-small: 0;
+  }
+}
+
+#sidebar-panel-header {
   display: none;
 }
 
@@ -18,6 +30,7 @@
 
 #nav-bar-customization-target {
   --toolbar-padding-inline: 0;
+  --toolbar-start-edge-padding: 0;
 }
 
 #nav-bar.browser-toolbar {
@@ -31,6 +44,12 @@
 
 .identity-box-button {
   padding-inline: var(--urlbar-icon-padding) !important;
+}
+
+.urlbarView-background {
+  .urlbar > .urlbarView > & {
+    margin-inline-end: 1px;
+  }
 }
 
 #tracking-protection-icon-container,
