@@ -27,8 +27,7 @@ npx @johnnymorganz/stylua-bin ./init.lua
    │  ├─ cfg_lazy_lsp_keymaps
    │  └─ cfg_lazy_lsp_servers
    ├─ cfg_lazy_treesitter: Highlight, edit, and navigate code
-   │  ├─ cfg_lazy_treesitter_langs
-   │  └─ cfg_lazy_treesitter_keymaps
+   │  └─ cfg_lazy_treesitter_langs
    ├─ cfg_lazy_onedark: Colorscheme inspired by Atom
    └─ cfg_lazy_desolate: Not-so-colorful colorscheme
 ]]
