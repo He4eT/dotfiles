@@ -30,6 +30,9 @@
   --color-ink-80: #27272a !important;
   --color-ink-90: #18181b !important;
 
+  --color-surface-raised: var(--tree-view-bg);
+  --color-surface-lower: var(--tree-view-bg);
+
   --foldertree-background: #e0e0e0 !important;
   --tree-view-bg: #e0e0e0 !important;
 }
